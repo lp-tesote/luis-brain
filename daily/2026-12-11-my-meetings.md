@@ -1,0 +1,23 @@
+---
+title: 2026-12-11 — my meetings
+tags: [daily, my-meetings, roam, fireflies]
+updated: 2026-12-11
+---
+
+## Meetings today
+
+- **Luis P. x Jose S.** (Fireflies, 11:00am) — SISUCA has integrated Tesote's bank sync and daily balance reports, eliminating manual bank lookups across multiple banks. They want to move from raw data toward actionable analytics: Reverón queries, cash flow dashboards, transactional-cost visibility. SAP migration is a priority but 2027 budget inclusion isn't confirmed yet; capacity is expected to grow from 200K to ~400K tons of rebar. Tesote proposed automating reconciliations on current SAP — first results possible in under 4 weeks, pending an ops review session.
+  → **mine:** Activate Reverón for Sizuca; send Reverón usage guide + reconciliation automation materials; coordinate 30-min ops session with Sizuca team (include their tech lead); contact Jose David via WhatsApp.
+
+- **Integración, automatización y prioridades comerciales** (Roam, 12:14pm) — Quick check-in with Felix. Strong cultural and technical fit. Felix has automated billing/collections (reminders, FX-rate workflows) and is redesigning processes for fuller automation; also connecting internal tools with teammates. Luis reaffirmed current priority: sell reconciliations aggressively while building. Both agreed growth and product improvements will come progressively. Luis plans to be in the Caracas office first week of January.
+
+- **Reconciliation Sales Pipeline and Integrations** (Roam, 12:42pm) — Full pipeline review (4 people). Tapa Maria positive (pending POV + small discount, connection planned post-Tuesday). Balu connected well, waiting on API/materials. Farmago connected bank + MegaSoft and wants an Odoo data-push demo. Ubi report nearly done, meeting next week. Motasa needs follow-up materials post-demo. MegaSoft self-service nearing readiness. Luis emphasized qualifying broadly (even uncommon ERPs) and prioritizing custom integrations where customer interest and economics justify it. Growth hypothesis: 2× customers + 2× deal size ≈ 4× growth rate. Q1 delivery is key.
+  → **mine:** Prepare Odoo demo for Farmago (with Daniel); post update in Balu WhatsApp group (Javier + Eduardo); investigate Master Group portal integration options (BNC access?); post meeting summary in Slack; send value-led follow-ups for Emporium and Calux (use a reconciliation case study).
+
+- **Tesote x Goliiive** (Fireflies, 2:30pm) — Go Live is a ticketing platform operating in Venezuela (~35–40% of revenue), Mexico (~40%), Europe, Panama, and other LATAM markets. Venezuela drives ~80% of operational issues; Mexico has equal or greater volume but manual monthly close. Multi-currency ops (EUR, VES, USD) with banks across 3 countries. TESOTE demoed daily data categorization and proposed integrating banks, accounting, ERP, billing, POS, and internal systems for automated reconciliations and accounting entries. Duplicate/missing transactions flagged as an open issue (possibly a bank-connection bug). Go Live will evaluate TESOTE's solution vs. in-house development on scope and cost. Next: Luis to coordinate a presentation with their internal automation team (date TBD).
+  → **mine:** Review duplicated transactions and missing movements; send written follow-up to Go Live.
+
+- **ALL HANDS: 2026** (Roam, 3:00pm) — Year-end team meeting, 20 participants, hosted by Veronica Alvite. Luis and Dan thanked the team for resilience and adaptability through a fast-changing AI-driven environment. Framed the year's accumulated experience as "latent energy" to convert into stronger PMF and meaningful growth. Reconciliation product showing promising early demand — sales conversations feeling easier than before. Q1 product delivery remains critical. Estefany highlighted AI tools (including Claude) as productivity multipliers across teams.
+
+- **Propuesta comercial, comisiones y leads** (Roam, 5:28pm) — Reviewed Creste proposal (accounts, transactions, pricing, possible discounts). Discussed commission structure for partners and vendors: referral fees vs. direct discounts for their clients. Flagged that inbound leads must be properly tracked in HubSpot so they can be reactivated via email campaigns. Esteban walked through Oct/Nov commission calculations: team bonuses, implementation payments, adjustments for churn and pending payments. Luis pushed toward automating commission calculations from reliable billing/payments data — current manual process needs a reliability fix first. Esteban also flagged a Cohen Caucho need: bank payments that don't auto-generate invoices need automated detection + alerting.
+  → **mine:** Review commission calculation files (and context) from Esteban — check Oct/Nov amounts including churn adjustments.
